@@ -1,0 +1,1092 @@
+{
+ "_note": "Add skills here. 'name' is shown to users; 'aliases' are lowercase spellings matched as whole words, ignoring case. 'exact_case' spellings must match case exactly (for words that are also normal English, e.g. 'Excel' the tool vs 'excel at').",
+ "skills": [
+  {
+   "name": "Python",
+   "aliases": [
+    "python",
+    "python3"
+   ]
+  },
+  {
+   "name": "Java",
+   "aliases": [
+    "java",
+    "core java"
+   ]
+  },
+  {
+   "name": "JavaScript",
+   "aliases": [
+    "javascript",
+    "js",
+    "es6"
+   ]
+  },
+  {
+   "name": "TypeScript",
+   "aliases": [
+    "typescript"
+   ]
+  },
+  {
+   "name": "C",
+   "aliases": [
+    "c programming",
+    "c language",
+    "embedded c"
+   ]
+  },
+  {
+   "name": "C++",
+   "aliases": [
+    "c++",
+    "cpp"
+   ]
+  },
+  {
+   "name": "C#",
+   "aliases": [
+    "c#",
+    "csharp",
+    "c sharp"
+   ]
+  },
+  {
+   "name": "Go",
+   "aliases": [
+    "golang",
+    "go lang"
+   ],
+   "exact_case": [
+    "Go (Golang)"
+   ]
+  },
+  {
+   "name": "Rust",
+   "aliases": [
+    "rust lang",
+    "rustlang"
+   ],
+   "exact_case": [
+    "Rust"
+   ]
+  },
+  {
+   "name": "Kotlin",
+   "aliases": [
+    "kotlin"
+   ]
+  },
+  {
+   "name": "Swift",
+   "aliases": [
+    "swiftui"
+   ],
+   "exact_case": [
+    "Swift"
+   ]
+  },
+  {
+   "name": "PHP",
+   "aliases": [
+    "php"
+   ]
+  },
+  {
+   "name": "Ruby",
+   "aliases": [
+    "ruby on rails",
+    "rails"
+   ],
+   "exact_case": [
+    "Ruby"
+   ]
+  },
+  {
+   "name": "R",
+   "aliases": [
+    "r programming",
+    "r language",
+    "rstudio"
+   ]
+  },
+  {
+   "name": "Scala",
+   "aliases": [
+    "scala"
+   ]
+  },
+  {
+   "name": "Dart",
+   "aliases": [
+    "dart lang"
+   ],
+   "exact_case": [
+    "Dart"
+   ]
+  },
+  {
+   "name": "MATLAB",
+   "aliases": [
+    "matlab"
+   ]
+  },
+  {
+   "name": "Bash",
+   "aliases": [
+    "bash",
+    "shell scripting",
+    "shell script"
+   ]
+  },
+  {
+   "name": "PowerShell",
+   "aliases": [
+    "powershell"
+   ]
+  },
+  {
+   "name": "HTML",
+   "aliases": [
+    "html",
+    "html5"
+   ]
+  },
+  {
+   "name": "CSS",
+   "aliases": [
+    "css",
+    "css3"
+   ]
+  },
+  {
+   "name": "Tailwind CSS",
+   "aliases": [
+    "tailwind",
+    "tailwind css",
+    "tailwindcss"
+   ]
+  },
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "bootstrap"
+   ]
+  },
+  {
+   "name": "React",
+   "aliases": [
+    "react",
+    "react.js",
+    "reactjs"
+   ]
+  },
+  {
+   "name": "React Native",
+   "aliases": [
+    "react native"
+   ]
+  },
+  {
+   "name": "Next.js",
+   "aliases": [
+    "next.js",
+    "nextjs"
+   ]
+  },
+  {
+   "name": "Angular",
+   "aliases": [
+    "angular",
+    "angularjs"
+   ]
+  },
+  {
+   "name": "Vue.js",
+   "aliases": [
+    "vue",
+    "vue.js",
+    "vuejs"
+   ]
+  },
+  {
+   "name": "Redux",
+   "aliases": [
+    "redux"
+   ]
+  },
+  {
+   "name": "Node.js",
+   "aliases": [
+    "node.js",
+    "nodejs",
+    "node js"
+   ]
+  },
+  {
+   "name": "Express.js",
+   "aliases": [
+    "express.js",
+    "expressjs",
+    "express js"
+   ]
+  },
+  {
+   "name": "Django",
+   "aliases": [
+    "django"
+   ]
+  },
+  {
+   "name": "Flask",
+   "aliases": [
+    "flask"
+   ]
+  },
+  {
+   "name": "FastAPI",
+   "aliases": [
+    "fastapi"
+   ]
+  },
+  {
+   "name": "Spring Boot",
+   "aliases": [
+    "spring boot",
+    "springboot",
+    "spring framework"
+   ]
+  },
+  {
+   "name": ".NET",
+   "aliases": [
+    ".net",
+    "asp.net",
+    "dotnet",
+    ".net core"
+   ]
+  },
+  {
+   "name": "Laravel",
+   "aliases": [
+    "laravel"
+   ]
+  },
+  {
+   "name": "Flutter",
+   "aliases": [
+    "flutter"
+   ]
+  },
+  {
+   "name": "Android",
+   "aliases": [
+    "android",
+    "android development"
+   ]
+  },
+  {
+   "name": "iOS",
+   "aliases": [
+    "ios development"
+   ]
+  },
+  {
+   "name": "REST API",
+   "aliases": [
+    "rest api",
+    "rest apis",
+    "restful",
+    "restful api"
+   ]
+  },
+  {
+   "name": "GraphQL",
+   "aliases": [
+    "graphql"
+   ]
+  },
+  {
+   "name": "Microservices",
+   "aliases": [
+    "microservices",
+    "microservice"
+   ]
+  },
+  {
+   "name": "SQL",
+   "aliases": [
+    "sql"
+   ]
+  },
+  {
+   "name": "MySQL",
+   "aliases": [
+    "mysql"
+   ]
+  },
+  {
+   "name": "PostgreSQL",
+   "aliases": [
+    "postgresql",
+    "postgres"
+   ]
+  },
+  {
+   "name": "MongoDB",
+   "aliases": [
+    "mongodb",
+    "mongo db"
+   ]
+  },
+  {
+   "name": "SQLite",
+   "aliases": [
+    "sqlite"
+   ]
+  },
+  {
+   "name": "Oracle",
+   "aliases": [
+    "oracle db",
+    "oracle database",
+    "oracle sql",
+    "pl/sql"
+   ],
+   "exact_case": [
+    "Oracle DB"
+   ]
+  },
+  {
+   "name": "Redis",
+   "aliases": [
+    "redis"
+   ]
+  },
+  {
+   "name": "Firebase",
+   "aliases": [
+    "firebase"
+   ]
+  },
+  {
+   "name": "Elasticsearch",
+   "aliases": [
+    "elasticsearch",
+    "elastic search"
+   ]
+  },
+  {
+   "name": "AWS",
+   "aliases": [
+    "aws",
+    "amazon web services",
+    "aws lambda",
+    "ec2",
+    "amazon s3"
+   ]
+  },
+  {
+   "name": "Azure",
+   "aliases": [
+    "azure",
+    "microsoft azure"
+   ]
+  },
+  {
+   "name": "Google Cloud",
+   "aliases": [
+    "gcp",
+    "google cloud",
+    "google cloud platform"
+   ]
+  },
+  {
+   "name": "Docker",
+   "aliases": [
+    "docker"
+   ]
+  },
+  {
+   "name": "Kubernetes",
+   "aliases": [
+    "kubernetes",
+    "k8s"
+   ]
+  },
+  {
+   "name": "Terraform",
+   "aliases": [
+    "terraform"
+   ]
+  },
+  {
+   "name": "Jenkins",
+   "aliases": [
+    "jenkins"
+   ]
+  },
+  {
+   "name": "CI/CD",
+   "aliases": [
+    "ci/cd",
+    "cicd",
+    "continuous integration",
+    "github actions"
+   ]
+  },
+  {
+   "name": "Linux",
+   "aliases": [
+    "linux",
+    "unix",
+    "ubuntu"
+   ]
+  },
+  {
+   "name": "Git",
+   "aliases": [
+    "git",
+    "github",
+    "gitlab",
+    "bitbucket"
+   ]
+  },
+  {
+   "name": "Nginx",
+   "aliases": [
+    "nginx"
+   ]
+  },
+  {
+   "name": "Machine Learning",
+   "aliases": [
+    "machine learning"
+   ],
+   "exact_case": [
+    "ML"
+   ]
+  },
+  {
+   "name": "Deep Learning",
+   "aliases": [
+    "deep learning",
+    "neural networks",
+    "neural network"
+   ]
+  },
+  {
+   "name": "NLP",
+   "aliases": [
+    "nlp",
+    "natural language processing"
+   ]
+  },
+  {
+   "name": "Computer Vision",
+   "aliases": [
+    "computer vision",
+    "opencv",
+    "image processing"
+   ]
+  },
+  {
+   "name": "Generative AI",
+   "aliases": [
+    "generative ai",
+    "genai",
+    "gen ai",
+    "llm",
+    "llms",
+    "large language models"
+   ]
+  },
+  {
+   "name": "RAG",
+   "aliases": [
+    "rag",
+    "retrieval augmented generation"
+   ]
+  },
+  {
+   "name": "LangChain",
+   "aliases": [
+    "langchain"
+   ]
+  },
+  {
+   "name": "TensorFlow",
+   "aliases": [
+    "tensorflow"
+   ]
+  },
+  {
+   "name": "PyTorch",
+   "aliases": [
+    "pytorch"
+   ]
+  },
+  {
+   "name": "Keras",
+   "aliases": [
+    "keras"
+   ]
+  },
+  {
+   "name": "scikit-learn",
+   "aliases": [
+    "scikit-learn",
+    "sklearn",
+    "scikit learn"
+   ]
+  },
+  {
+   "name": "YOLO",
+   "aliases": [
+    "yolo",
+    "yolov5",
+    "yolov8",
+    "ultralytics"
+   ]
+  },
+  {
+   "name": "Hugging Face",
+   "aliases": [
+    "hugging face",
+    "huggingface"
+   ]
+  },
+  {
+   "name": "Pandas",
+   "aliases": [
+    "pandas"
+   ]
+  },
+  {
+   "name": "NumPy",
+   "aliases": [
+    "numpy"
+   ]
+  },
+  {
+   "name": "Matplotlib",
+   "aliases": [
+    "matplotlib",
+    "seaborn"
+   ]
+  },
+  {
+   "name": "Data Analysis",
+   "aliases": [
+    "data analysis",
+    "data analytics"
+   ]
+  },
+  {
+   "name": "Data Visualization",
+   "aliases": [
+    "data visualization",
+    "data visualisation"
+   ]
+  },
+  {
+   "name": "Statistics",
+   "aliases": [
+    "statistics",
+    "statistical analysis"
+   ]
+  },
+  {
+   "name": "Power BI",
+   "aliases": [
+    "power bi",
+    "powerbi"
+   ]
+  },
+  {
+   "name": "Tableau",
+   "aliases": [
+    "tableau"
+   ]
+  },
+  {
+   "name": "Excel",
+   "aliases": [
+    "ms excel",
+    "microsoft excel",
+    "advanced excel",
+    "excel vba"
+   ],
+   "exact_case": [
+    "Excel",
+    "EXCEL"
+   ]
+  },
+  {
+   "name": "Apache Spark",
+   "aliases": [
+    "pyspark",
+    "apache spark",
+    "spark sql"
+   ],
+   "exact_case": [
+    "Spark"
+   ]
+  },
+  {
+   "name": "Hadoop",
+   "aliases": [
+    "hadoop"
+   ]
+  },
+  {
+   "name": "Airflow",
+   "aliases": [
+    "airflow",
+    "apache airflow"
+   ]
+  },
+  {
+   "name": "Kafka",
+   "aliases": [
+    "kafka",
+    "apache kafka"
+   ]
+  },
+  {
+   "name": "ETL",
+   "aliases": [
+    "etl",
+    "data pipeline",
+    "data pipelines"
+   ]
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [
+    "snowflake"
+   ]
+  },
+  {
+   "name": "MLOps",
+   "aliases": [
+    "mlops"
+   ]
+  },
+  {
+   "name": "IoT",
+   "aliases": [
+    "iot",
+    "internet of things"
+   ]
+  },
+  {
+   "name": "MQTT",
+   "aliases": [
+    "mqtt"
+   ]
+  },
+  {
+   "name": "SCADA",
+   "aliases": [
+    "scada"
+   ]
+  },
+  {
+   "name": "PLC",
+   "aliases": [
+    "plc",
+    "plc programming"
+   ]
+  },
+  {
+   "name": "Embedded Systems",
+   "aliases": [
+    "embedded systems",
+    "embedded software",
+    "microcontroller",
+    "microcontrollers",
+    "arduino",
+    "raspberry pi"
+   ]
+  },
+  {
+   "name": "Selenium",
+   "aliases": [
+    "selenium"
+   ]
+  },
+  {
+   "name": "Manual Testing",
+   "aliases": [
+    "manual testing"
+   ]
+  },
+  {
+   "name": "Automation Testing",
+   "aliases": [
+    "automation testing",
+    "test automation"
+   ]
+  },
+  {
+   "name": "Jest",
+   "aliases": [
+    "jest"
+   ]
+  },
+  {
+   "name": "Pytest",
+   "aliases": [
+    "pytest"
+   ]
+  },
+  {
+   "name": "Postman",
+   "aliases": [
+    "postman"
+   ]
+  },
+  {
+   "name": "Figma",
+   "aliases": [
+    "figma"
+   ]
+  },
+  {
+   "name": "UI/UX Design",
+   "aliases": [
+    "ui/ux",
+    "ux design",
+    "ui design",
+    "user experience"
+   ]
+  },
+  {
+   "name": "Photoshop",
+   "aliases": [
+    "photoshop",
+    "adobe photoshop"
+   ]
+  },
+  {
+   "name": "Cybersecurity",
+   "aliases": [
+    "cybersecurity",
+    "cyber security",
+    "information security",
+    "network security"
+   ]
+  },
+  {
+   "name": "Networking",
+   "aliases": [
+    "networking",
+    "tcp/ip",
+    "ccna"
+   ]
+  },
+  {
+   "name": "Agile",
+   "aliases": [
+    "agile",
+    "scrum",
+    "kanban"
+   ]
+  },
+  {
+   "name": "JIRA",
+   "aliases": [
+    "jira"
+   ]
+  },
+  {
+   "name": "Project Management",
+   "aliases": [
+    "project management"
+   ]
+  },
+  {
+   "name": "Digital Marketing",
+   "aliases": [
+    "digital marketing",
+    "seo",
+    "search engine optimization",
+    "social media marketing"
+   ]
+  },
+  {
+   "name": "Content Writing",
+   "aliases": [
+    "content writing",
+    "copywriting"
+   ]
+  },
+  {
+   "name": "Salesforce",
+   "aliases": [
+    "salesforce"
+   ]
+  },
+  {
+   "name": "SAP",
+   "aliases": [
+    "sap erp",
+    "sap hana",
+    "sap abap",
+    "sap fico",
+    "sap mm",
+    "sap sd"
+   ],
+   "exact_case": [
+    "SAP"
+   ]
+  },
+  {
+   "name": "Tally",
+   "aliases": [
+    "tally erp",
+    "tally prime"
+   ],
+   "exact_case": [
+    "Tally",
+    "TALLY"
+   ]
+  },
+  {
+   "name": "AutoCAD",
+   "aliases": [
+    "autocad"
+   ]
+  },
+  {
+   "name": "SolidWorks",
+   "aliases": [
+    "solidworks"
+   ]
+  },
+  {
+   "name": "Communication",
+   "aliases": [
+    "communication skills",
+    "verbal communication",
+    "written communication"
+   ]
+  },
+  {
+   "name": "Leadership",
+   "aliases": [
+    "leadership",
+    "team leadership",
+    "led a team"
+   ]
+  },
+  {
+   "name": "Problem Solving",
+   "aliases": [
+    "problem solving",
+    "problem-solving"
+   ]
+  },
+  {
+   "name": "Data Structures & Algorithms",
+   "aliases": [
+    "data structures",
+    "algorithms",
+    "dsa"
+   ]
+  }
+ ],
+ "job_titles": [
+  "software engineer",
+  "software developer",
+  "senior software engineer",
+  "full stack developer",
+  "frontend developer",
+  "front end developer",
+  "backend developer",
+  "back end developer",
+  "web developer",
+  "mobile developer",
+  "android developer",
+  "ios developer",
+  "flutter developer",
+  "python developer",
+  "java developer",
+  "react developer",
+  "node.js developer",
+  ".net developer",
+  "data scientist",
+  "data analyst",
+  "data engineer",
+  "business analyst",
+  "machine learning engineer",
+  "ml engineer",
+  "ai engineer",
+  "deep learning engineer",
+  "computer vision engineer",
+  "nlp engineer",
+  "devops engineer",
+  "cloud engineer",
+  "site reliability engineer",
+  "qa engineer",
+  "test engineer",
+  "automation engineer",
+  "embedded engineer",
+  "iot engineer",
+  "scada engineer",
+  "network engineer",
+  "security analyst",
+  "ui/ux designer",
+  "product manager",
+  "project manager",
+  "technical lead",
+  "team lead",
+  "intern",
+  "software intern",
+  "graduate engineer trainee",
+  "trainee"
+ ],
+ "locations": [
+  "bangalore",
+  "bengaluru",
+  "hyderabad",
+  "pune",
+  "mumbai",
+  "navi mumbai",
+  "chennai",
+  "delhi",
+  "new delhi",
+  "noida",
+  "gurgaon",
+  "gurugram",
+  "kolkata",
+  "ahmedabad",
+  "jaipur",
+  "kochi",
+  "coimbatore",
+  "indore",
+  "chandigarh",
+  "bhubaneswar",
+  "nagpur",
+  "lucknow",
+  "trivandrum",
+  "thiruvananthapuram",
+  "mysore",
+  "vadodara",
+  "surat",
+  "visakhapatnam",
+  "patna",
+  "ranchi",
+  "angul",
+  "rourkela",
+  "bhopal",
+  "remote"
+ ],
+ "degrees": [
+  {
+   "name": "Ph.D.",
+   "patterns": [
+    "ph\\.?d",
+    "doctorate"
+   ]
+  },
+  {
+   "name": "M.Tech",
+   "patterns": [
+    "m\\.?\\s?tech"
+   ]
+  },
+  {
+   "name": "M.E.",
+   "patterns": [
+    "m\\.e\\.",
+    "master of engineering"
+   ]
+  },
+  {
+   "name": "MCA",
+   "patterns": [
+    "mca",
+    "master of computer applications"
+   ]
+  },
+  {
+   "name": "MBA",
+   "patterns": [
+    "mba",
+    "master of business administration"
+   ]
+  },
+  {
+   "name": "M.Sc",
+   "patterns": [
+    "m\\.?\\s?sc",
+    "master of science"
+   ]
+  },
+  {
+   "name": "B.Tech",
+   "patterns": [
+    "b\\.?\\s?tech"
+   ]
+  },
+  {
+   "name": "B.E.",
+   "patterns": [
+    "b\\.e\\.",
+    "bachelor of engineering"
+   ]
+  },
+  {
+   "name": "BCA",
+   "patterns": [
+    "bca",
+    "bachelor of computer applications"
+   ]
+  },
+  {
+   "name": "B.Sc",
+   "patterns": [
+    "b\\.?\\s?sc",
+    "bachelor of science"
+   ]
+  },
+  {
+   "name": "B.Com",
+   "patterns": [
+    "b\\.?\\s?com",
+    "bachelor of commerce"
+   ]
+  },
+  {
+   "name": "BBA",
+   "patterns": [
+    "bba",
+    "bachelor of business administration"
+   ]
+  },
+  {
+   "name": "Diploma",
+   "patterns": [
+    "diploma"
+   ]
+  }
+ ],
+ "ambiguous_names": [
+  "Excel",
+  "Swift",
+  "Oracle",
+  "Rust",
+  "Apache Spark",
+  "SAP",
+  "Tally",
+  "Dart",
+  "Ruby",
+  "Go",
+  "Communication",
+  "Leadership",
+  "Agile"
+ ]
+}

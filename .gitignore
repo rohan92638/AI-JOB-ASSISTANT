@@ -1,0 +1,101 @@
+# =====================================================================
+#  AI Job Assistant - files Git must NOT track
+#  Kept on purpose: .env.example, source code, requirements.txt,
+#  package.json, package-lock.json, test fixture resumes (fake data).
+# =====================================================================
+
+# ---------- Secrets / API keys ----------
+# Real keys live only in backend/.env (see backend/.env.example)
+.env
+.env.*
+*.env
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+service-account*.json
+
+# ---------- Resumes / uploads (personal data) ----------
+# The app never stores resumes, but a resume saved here (e.g. for
+# scripts/calibrate.py) must never be committed.
+uploads/
+resumes/
+*.pdf
+*.doc
+*.docx
+# ...except the fake sample resumes the tests need
+!backend/tests/fixtures/*.pdf
+!backend/tests/fixtures/*.docx
+
+# ---------- Databases / cache ----------
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.db
+*.db-journal
+
+# ---------- Python / FastAPI ----------
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.ipynb_checkpoints/
+# Hugging Face / sentence-transformers model downloads (if cached locally)
+.cache/
+models/
+
+# ---------- Node.js / React (Vite) ----------
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+*.local
+.eslintcache
+.npm/
+
+# ---------- Logs ----------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Deploy tools ----------
+.vercel/
+.render/
+
+# ---------- IDE / editor ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+# Claude Code local settings (may hold personal config)
+.claude/settings.local.json
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
