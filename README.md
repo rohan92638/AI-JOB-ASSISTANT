@@ -14,6 +14,9 @@ AI JOB ASSISTANT/
   venv/       your Python virtual environment
 ```
 
+> **New here?** See **[RUNNING.md](RUNNING.md)** for a step-by-step guide to running the
+> backend and frontend, with checks and fixes for common problems.
+
 ---
 
 ## 1. First-time setup (Windows, VS Code terminal)
@@ -66,7 +69,7 @@ can test everything right away. For real jobs, put keys in `backend/.env`:
 |---|---|---|
 | JSearch | https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch (or search "JSearch" on RapidAPI) → Subscribe to the free Basic plan → copy `X-RapidAPI-Key` | Google for Jobs: LinkedIn, Indeed, Glassdoor, Naukri (some), company sites |
 | Adzuna | https://developer.adzuna.com/signup | India job ads |
-| Greenhouse / Lever | No key. Add board names, e.g. `GREENHOUSE_COMPANIES=razorpay` | Jobs straight from company career pages |
+| Greenhouse / Lever | No key. Add board names, e.g. `GREENHOUSE_COMPANIES=groww` or `LEVER_COMPANIES=meesho` | Jobs straight from company career pages |
 
 Restart the backend after editing `.env`. Searches are cached for 6 hours to save your free quota.
 
